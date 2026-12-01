@@ -1,0 +1,24 @@
+# 빌드 산출물·의존성
+node_modules/
+dist/
+backend/target/
+*.log
+
+# 비밀 설정 (.env.example만 올린다)
+.env
+
+# 문서(.md)와 Claude 관련 파일은 올리지 않는다
+*.md
+CLAUDE.md
+.claude/
+
+# 개발 도구 설정
+.github/
+.idea/
+.vscode/
+
+# 수업 자료·서버 정보, 임시 파일
+docs/4일차_5개주제_기본_산출물_설명.pptx
+docs/db 정보.txt
+~$*
+*.zip
